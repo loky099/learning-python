@@ -1,0 +1,2 @@
+#__init__.py è un file speciale di Python che serve a trasformare una normale cartella in un pacchetto (package), 
+# cioè una raccolta organizzata di moduli (file .py) che puoi importare in altri file del tuo progetto.
